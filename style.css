@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fdf6ee;
+    color: #2b1d0e;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #c0622f;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #2b1d0e;
+    font-weight: bold;
+}
+
+.hero {
+    background-color: #2b1d0e;
+    color: white;
+    text-align: center;
+    padding: 70px 60px;
+}
+
+.hero span {
+    background-color: #c0622f;
+    color: white;
+    padding: 7px 10px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 15px;
+}
+
+.hero h2 {
+    font-size: 76px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #d4b89a;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-buttons .hero-btn {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 9px;
+    background-color: #c0622f;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    min-width: 150px;
+}
+
+.hero-buttons #learn-more {
+    padding: 14px 28px;
+    border: 2px solid white;
+    border-radius: 9px;
+    background-color: #2b1d0e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    min-width: 150px;
+}
+
+.why-choose-us {
+    text-align: center;
+    padding: 70px 60px;
+}
+
+.why-choose-us h2 {
+    font-size: 2.4rem;
+    font-weight: bold;
+}
+
+.why-choose-us h2 {
+    font-size: 2.4rem;
+    font-weight: bold;
+}
+
+.why-choose-us p {
+    font-size: 16px;
+    color: #7a6552;
+}
+
+.why-choose-us .row {
+    padding-top: 50px;
+    row-gap: 20px;
+}
+
+.why-choose-us .row .col-4>div {
+    background: white;
+    border: 1px solid #d9c8b5;
+    border-radius: 20px;
+    padding: 50px 50px;
+    text-align: center;
+    height: 100%;
+}
+
+.slogan {
+    background-color: #c0622f;
+    color: white;
+    padding: 70px 60px;
+    text-align: center;
+}
+
+.pricing {
+    padding: 30px 70px;
+}
+.pricing h2 {
+    text-align: center;
+    font-size: 2.4rem;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.pricing p {
+    text-align: center;
+    font-size: 16px;
+    color: #7a6552;
+}
+.pricing .row {
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 50px;
+    gap: 20px;
+}
+.pricing .row .col-6 {
+    flex: 0 0 calc(50% - 10px);
+    max-width: calc(50% - 10px);
+    background-color: white;
+    border: 1px solid #d9c8b5;
+    border-radius: 20px;
+    padding: 50px 50px;
+    text-align: center;
+    height: 100%;
+}
+.pricing .row .col-6 h3 {
+    font-size: 16px;
+    color: #c0622f;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.pricing .row .col-6 span {
+    font-size: 3rem;
+    font-weight: bold;
+    color: black;
+}
+.price-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    width: fit-content;
+}
+.price-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    justify-content: flex-start;
+}
+.price-list li::before {
+    content: "✓";
+    color: #c76b30;
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 1;
+}
+.pricing .row .col-6 #free {
+    padding: 10px 60px;
+    border: solid 2px #c0622f;
+    border-radius: 9px;
+    background-color: white;
+    color: #c0622f;
+    font-weight: bold;
+    cursor: pointer;
+    min-width: 150px;
+}
+.pricing .row .col-6 #pro {
+    padding: 10px 67px;
+    border: solid 2px #c0622f;
+    border-radius: 9px;
+    background-color: #c0622f;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    min-width: 150px;
+}
+
+footer {
+    background-color: #2b1d0e;
+    padding: 30px 60px;
+}
+footer .footer-brand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.footer-brand h2 {
+    font-size: 40px;
+    color: white;
+    font-weight: bold;
+    margin: 0;
+}
+.footer-brand p {
+    font-size: 12px;
+    color: #a08060;
+    font-weight: bold;
+    margin: 0;
+}
+footer nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 10px;
+    /* top right bottom left */
+}
+footer nav ul li a {
+    text-decoration: none;
+    color: #a08060;
+}
